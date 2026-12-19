@@ -8,7 +8,7 @@ export async function POST(req: Request) {
     process.env.GROQ_API_KEY ? "FOUND" : "NOT FOUND",
   );
   const result = streamText({
-    model: groq("openai/gpt-oss-120b"),
+    model: groq("openai/gpt-oss-20b"),
     system:
       "تو یک دستیار هوشمند فارسی زبان هستی. پاسخ‌هایت کوتاه و مفید باشند.",
 
